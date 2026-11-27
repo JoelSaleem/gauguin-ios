@@ -149,3 +149,29 @@ public enum Generator {
         }
     }
 }
+
+public extension Puzzle {
+    /// Wrap as a FixtureGrid (rating fields unused here) so ClassicalRating helpers apply.
+    func asFixture() -> FixtureGrid {
+        FixtureGrid(variant: variant, cells: cells, cages: cages, classicalRating: 0)
+    }
+}
+
+public extension Generator {
+    /// Generate until the grid's band is in `bands`. Accepts any grid when the variant is unsupported
+    /// or `bands` covers all settings (mirrors DifficultyAwareGridCreator.isWantedDifficulty).
+    static func generateInBand(side: Int, digitSetting: DigitSetting, cageOperation: String,
+                               singleCageUsage: String, bands: Set<DifficultySetting>,
+                               rater: DifficultyRater, using rng: inout SeededRNG) -> Puzzle {
+        let acceptAny = bands.count == DifficultySetting.allCases.count
+        while true {
+            let puzzle = generateSquare(side: side, digitSetting: digitSetting, cageOperation: cageOperation,
+                                        singleCageUsage: singleCageUsage, using: &rng)
+            if acceptAny || !rater.isSupported(puzzle.variant) { return puzzle }
+            let rating = ClassicalRating.rating(for: puzzle.asFixture())
+            if let band = rater.band(for: puzzle.variant, classicalRating: rating), bands.contains(band) {
+                return puzzle
+            }
+        }
+    }
+}
