@@ -133,3 +133,19 @@ enum OperationDecider {
         return hi % lo == 0
     }
 }
+
+public enum Generator {
+    /// Generate-until-unique (ports RandomCageGridCalculator's retry loop).
+    public static func generateSquare(side: Int, digitSetting: DigitSetting, cageOperation: String,
+                                      singleCageUsage: String, using rng: inout SeededRNG) -> Puzzle {
+        let digits = digitSetting.possibleDigits(amountOfNumbers: side)
+        let variant = Variant(width: side, height: side, showOperators: true,
+                              cageOperation: cageOperation, digitSetting: digitSetting.rawValue,
+                              singleCageUsage: singleCageUsage)
+        while true {
+            let values = LatinSquare.generate(side: side, digits: digits, using: &rng)
+            let puzzle = CageFormation.formCages(side: side, values: values, variant: variant, using: &rng)
+            if UniquenessSolver.countSolutions(of: puzzle, limit: 2) == 1 { return puzzle }
+        }
+    }
+}
