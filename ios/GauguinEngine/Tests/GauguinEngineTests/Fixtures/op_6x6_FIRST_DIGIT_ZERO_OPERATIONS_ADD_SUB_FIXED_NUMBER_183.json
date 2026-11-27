@@ -12,56 +12,56 @@
             "cellNumber": 0,
             "row": 0,
             "column": 0,
-            "value": 1,
+            "value": 5,
             "cageId": 3
         },
         {
             "cellNumber": 1,
             "row": 0,
             "column": 1,
-            "value": 5,
+            "value": 3,
             "cageId": 3
         },
         {
             "cellNumber": 2,
             "row": 0,
             "column": 2,
-            "value": 2,
+            "value": 0,
             "cageId": 3
         },
         {
             "cellNumber": 3,
             "row": 0,
             "column": 3,
-            "value": 0,
+            "value": 1,
             "cageId": 4
         },
         {
             "cellNumber": 4,
             "row": 0,
             "column": 4,
-            "value": 3,
-            "cageId": 5
+            "value": 2,
+            "cageId": 2
         },
         {
             "cellNumber": 5,
             "row": 0,
             "column": 5,
             "value": 4,
-            "cageId": 1
+            "cageId": 5
         },
         {
             "cellNumber": 6,
             "row": 1,
             "column": 0,
             "value": 3,
-            "cageId": 6
+            "cageId": 3
         },
         {
             "cellNumber": 7,
             "row": 1,
             "column": 1,
-            "value": 4,
+            "value": 2,
             "cageId": 6
         },
         {
@@ -69,7 +69,7 @@
             "row": 1,
             "column": 2,
             "value": 1,
-            "cageId": 4
+            "cageId": 6
         },
         {
             "cellNumber": 9,
@@ -82,7 +82,7 @@
             "cellNumber": 10,
             "row": 1,
             "column": 4,
-            "value": 2,
+            "value": 4,
             "cageId": 5
         },
         {
@@ -90,97 +90,97 @@
             "row": 1,
             "column": 5,
             "value": 0,
-            "cageId": 7
+            "cageId": 5
         },
         {
             "cellNumber": 12,
             "row": 2,
             "column": 0,
-            "value": 5,
-            "cageId": 8
+            "value": 0,
+            "cageId": 7
         },
         {
             "cellNumber": 13,
             "row": 2,
             "column": 1,
-            "value": 2,
-            "cageId": 8
+            "value": 5,
+            "cageId": 6
         },
         {
             "cellNumber": 14,
             "row": 2,
             "column": 2,
-            "value": 0,
-            "cageId": 9
+            "value": 4,
+            "cageId": 4
         },
         {
             "cellNumber": 15,
             "row": 2,
             "column": 3,
-            "value": 3,
-            "cageId": 0
+            "value": 2,
+            "cageId": 4
         },
         {
             "cellNumber": 16,
             "row": 2,
             "column": 4,
-            "value": 4,
-            "cageId": 5
+            "value": 1,
+            "cageId": 8
         },
         {
             "cellNumber": 17,
             "row": 2,
             "column": 5,
-            "value": 1,
-            "cageId": 7
+            "value": 3,
+            "cageId": 9
         },
         {
             "cellNumber": 18,
             "row": 3,
             "column": 0,
             "value": 2,
-            "cageId": 2
+            "cageId": 7
         },
         {
             "cellNumber": 19,
             "row": 3,
             "column": 1,
-            "value": 1,
-            "cageId": 8
+            "value": 4,
+            "cageId": 0
         },
         {
             "cellNumber": 20,
             "row": 3,
             "column": 2,
             "value": 3,
-            "cageId": 9
+            "cageId": 10
         },
         {
             "cellNumber": 21,
             "row": 3,
             "column": 3,
-            "value": 4,
+            "value": 0,
             "cageId": 10
         },
         {
             "cellNumber": 22,
             "row": 3,
             "column": 4,
-            "value": 0,
-            "cageId": 7
+            "value": 5,
+            "cageId": 8
         },
         {
             "cellNumber": 23,
             "row": 3,
             "column": 5,
-            "value": 5,
-            "cageId": 7
+            "value": 1,
+            "cageId": 9
         },
         {
             "cellNumber": 24,
             "row": 4,
             "column": 0,
-            "value": 4,
+            "value": 1,
             "cageId": 11
         },
         {
@@ -195,87 +195,87 @@
             "row": 4,
             "column": 2,
             "value": 5,
-            "cageId": 9
+            "cageId": 1
         },
         {
             "cellNumber": 27,
             "row": 4,
             "column": 3,
-            "value": 2,
-            "cageId": 10
+            "value": 4,
+            "cageId": 12
         },
         {
             "cellNumber": 28,
             "row": 4,
             "column": 4,
-            "value": 1,
-            "cageId": 12
+            "value": 3,
+            "cageId": 9
         },
         {
             "cellNumber": 29,
             "row": 4,
             "column": 5,
-            "value": 3,
-            "cageId": 12
+            "value": 2,
+            "cageId": 9
         },
         {
             "cellNumber": 30,
             "row": 5,
             "column": 0,
-            "value": 0,
+            "value": 4,
             "cageId": 13
         },
         {
             "cellNumber": 31,
             "row": 5,
             "column": 1,
-            "value": 3,
+            "value": 1,
             "cageId": 13
         },
         {
             "cellNumber": 32,
             "row": 5,
             "column": 2,
-            "value": 4,
-            "cageId": 13
+            "value": 2,
+            "cageId": 12
         },
         {
             "cellNumber": 33,
             "row": 5,
             "column": 3,
-            "value": 1,
-            "cageId": 10
+            "value": 3,
+            "cageId": 12
         },
         {
             "cellNumber": 34,
             "row": 5,
             "column": 4,
-            "value": 5,
-            "cageId": 12
+            "value": 0,
+            "cageId": 14
         },
         {
             "cellNumber": 35,
             "row": 5,
             "column": 5,
-            "value": 2,
-            "cageId": 12
+            "value": 5,
+            "cageId": 14
         }
     ],
     "cages": [
         {
             "id": 0,
             "action": "ACTION_NONE",
-            "result": 3,
+            "result": 4,
             "cellNumbers": [
-                15
+                19
             ]
         },
         {
             "id": 1,
             "action": "ACTION_NONE",
-            "result": 4,
+            "result": 5,
             "cellNumbers": [
-                5
+                26
             ]
         },
         {
@@ -283,93 +283,93 @@
             "action": "ACTION_NONE",
             "result": 2,
             "cellNumbers": [
-                18
+                4
             ]
         },
         {
             "id": 3,
             "action": "ACTION_ADD",
-            "result": 8,
+            "result": 11,
             "cellNumbers": [
                 0,
                 1,
-                2
+                2,
+                6
             ]
         },
         {
             "id": 4,
             "action": "ACTION_ADD",
-            "result": 6,
+            "result": 12,
             "cellNumbers": [
                 3,
                 9,
-                8
+                15,
+                14
             ]
         },
         {
             "id": 5,
             "action": "ACTION_ADD",
-            "result": 9,
+            "result": 8,
             "cellNumbers": [
-                4,
-                10,
-                16
+                5,
+                11,
+                10
             ]
         },
         {
             "id": 6,
             "action": "ACTION_ADD",
-            "result": 7,
+            "result": 8,
             "cellNumbers": [
-                6,
-                7
+                7,
+                8,
+                13
             ]
         },
         {
             "id": 7,
-            "action": "ACTION_ADD",
-            "result": 6,
+            "action": "ACTION_SUBTRACT",
+            "result": 2,
             "cellNumbers": [
-                11,
-                17,
-                23,
-                22
+                12,
+                18
             ]
         },
         {
             "id": 8,
             "action": "ACTION_ADD",
-            "result": 8,
+            "result": 6,
             "cellNumbers": [
-                12,
-                13,
-                19
+                16,
+                22
             ]
         },
         {
             "id": 9,
             "action": "ACTION_ADD",
-            "result": 8,
+            "result": 9,
             "cellNumbers": [
-                14,
-                20,
-                26
+                17,
+                23,
+                29,
+                28
             ]
         },
         {
             "id": 10,
             "action": "ACTION_ADD",
-            "result": 7,
+            "result": 3,
             "cellNumbers": [
-                21,
-                27,
-                33
+                20,
+                21
             ]
         },
         {
             "id": 11,
             "action": "ACTION_SUBTRACT",
-            "result": 4,
+            "result": 1,
             "cellNumbers": [
                 24,
                 25
@@ -378,24 +378,32 @@
         {
             "id": 12,
             "action": "ACTION_ADD",
-            "result": 11,
+            "result": 9,
             "cellNumbers": [
-                28,
-                29,
-                34,
-                35
+                27,
+                33,
+                32
             ]
         },
         {
             "id": 13,
             "action": "ACTION_ADD",
-            "result": 7,
+            "result": 5,
             "cellNumbers": [
                 30,
-                31,
-                32
+                31
+            ]
+        },
+        {
+            "id": 14,
+            "action": "ACTION_SUBTRACT",
+            "result": 5,
+            "cellNumbers": [
+                34,
+                35
             ]
         }
     ],
-    "classicalRating": 31.17895450174046
+    "classicalRating": 31.605273541451268,
+    "difficultyBand": "HARD"
 }

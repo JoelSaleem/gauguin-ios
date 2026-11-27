@@ -5,6 +5,16 @@ public struct FixtureGrid: Codable, Sendable, Equatable {
     public let cells: [Cell]
     public let cages: [Cage]
     public let classicalRating: Double
+    public let difficultyBand: String?
+
+    public init(variant: Variant, cells: [Cell], cages: [Cage],
+                classicalRating: Double, difficultyBand: String? = nil) {
+        self.variant = variant
+        self.cells = cells
+        self.cages = cages
+        self.classicalRating = classicalRating
+        self.difficultyBand = difficultyBand
+    }
 }
 
 public enum Fixtures {

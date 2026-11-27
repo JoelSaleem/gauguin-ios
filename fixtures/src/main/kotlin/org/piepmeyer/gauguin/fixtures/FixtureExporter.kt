@@ -4,6 +4,7 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 import org.piepmeyer.gauguin.creation.GridCreator
+import org.piepmeyer.gauguin.difficulty.GameDifficultyRater
 import org.piepmeyer.gauguin.difficulty.GridDifficultyCalculator
 import org.piepmeyer.gauguin.grid.Grid
 import org.piepmeyer.gauguin.grid.GridSize
@@ -47,7 +48,10 @@ data class FixtureGrid(
     val cells: List<FixtureCell>,
     val cages: List<FixtureCage>,
     val classicalRating: Double,
+    val difficultyBand: String?,
 )
+
+private val difficultyRater = GameDifficultyRater()
 
 private fun Grid.toFixture(): FixtureGrid =
     FixtureGrid(
@@ -63,6 +67,7 @@ private fun Grid.toFixture(): FixtureGrid =
         cells = cells.map { FixtureCell(it.cellNumber, it.row, it.column, it.value, it.cage().id) },
         cages = cages.map { c -> FixtureCage(c.id, c.action.name, c.result, c.cells.map { it.cellNumber }) },
         classicalRating = GridDifficultyCalculator(this).calculate(),
+        difficultyBand = difficultyRater.difficulty(this)?.name,
     )
 
 fun main() {
