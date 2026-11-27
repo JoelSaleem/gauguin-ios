@@ -14,6 +14,11 @@ application {
     mainClass.set("org.piepmeyer.gauguin.fixtures.FixtureExporterKt")
 }
 
+// Resolve the exporter's relative output path against the repo root, not the subproject dir.
+tasks.named<JavaExec>("run") {
+    workingDir = rootProject.projectDir
+}
+
 kotlin {
     jvmToolchain(21)
 }
