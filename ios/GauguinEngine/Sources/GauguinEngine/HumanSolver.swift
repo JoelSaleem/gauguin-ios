@@ -1,0 +1,82 @@
+enum FillSingleCages {
+    /// Fill each SINGLE+NONE cage's cell with its result (the givens); return the count.
+    static func fill(_ grid: SolverGrid) -> Int {
+        var filled = 0
+        for cage in grid.cages where cage.action == .none && cage.cellNumbers.count == 1 {
+            let cell = grid.cell(cage.cellNumbers[0])
+            if !cell.isUserValueSet { grid.setUserValueAndRemovePossibles(cell, cage.result); filled += 1 }
+        }
+        return filled
+    }
+}
+
+struct RegistryEntry { let name: String; let weight: Int; let isNishio: Bool; let strategy: HumanStrategy }
+
+enum StrategyRegistry {
+    /// MUST stay in gauguin's HumanSolverStrategies order. Append entries as strategies are ported (Task G).
+    static let all: [RegistryEntry] = [
+        RegistryEntry(name: "SinglePossibleInCell", weight: 2, isNishio: false, strategy: SinglePossibleInCell()),
+    ]
+}
+
+public struct HumanResult: Equatable { public let success: Bool; public let usedNishio: Bool; public let difficulty: Int }
+public struct SolveStep: Equatable { public let strategy: String; public let weight: Int; public let changed: [Int] }
+
+public final class HumanSolver {
+    private let grid: SolverGrid
+    private let registry: [RegistryEntry]
+    public private(set) var trace: [SolveStep] = []
+
+    public init(grid: SolverGrid, avoidNishio: Bool = false) {
+        self.grid = grid
+        self.registry = avoidNishio ? StrategyRegistry.all.filter { !$0.isNishio } : StrategyRegistry.all
+    }
+
+    /// Mirrors HumanSolver.solveAndCalculateDifficulty.
+    public func solveAndCalculateDifficulty(avoidReveal: Bool = false) -> HumanResult {
+        let cache = SolverCache(grid)
+        var difficulty = FillSingleCages.fill(grid)
+        var success = true
+        var usedNishio = false
+        var changedCells: [SolverCell] = []
+        cache.initialize(); cache.validateAll()
+
+        while !grid.isSolved() {
+            if !changedCells.isEmpty { cache.validate(changedCells) }
+            if let step = doProgress(cache) {
+                difficulty += step.entry.weight
+                if step.entry.isNishio { usedNishio = true }
+                changedCells = step.changed
+                trace.append(SolveStep(strategy: step.entry.name, weight: step.entry.weight,
+                                       changed: step.changed.map(\.cellNumber)))
+            } else {
+                difficulty += 1000
+                success = false
+                if avoidReveal { break }
+                revealUnsolvedCell(&changedCells)
+            }
+        }
+        return HumanResult(success: success, usedNishio: usedNishio, difficulty: difficulty)
+    }
+
+    private func doProgress(_ cache: SolverCache) -> (entry: RegistryEntry, changed: [SolverCell])? {
+        for entry in registry {
+            if case let .success(changed) = entry.strategy.fillCells(grid, cache) { return (entry, changed) }
+        }
+        return nil
+    }
+
+    private func revealUnsolvedCell(_ changedCells: inout [SolverCell]) {
+        let target = grid.cells.filter { !$0.isUserValueSet }.min { $0.possibles.count < $1.possibles.count }!
+        changedCells = grid.setUserValueAndRemovePossibles(target, target.value)
+    }
+}
+
+public enum HumanDifficulty {
+    /// Mirrors HumanDifficultyCalculatorImpl: solve a fresh prepared copy.
+    public static func rate(_ puzzle: Puzzle, avoidNishioAndReveal: Bool = false) -> HumanResult {
+        let grid = SolverGrid(puzzle: puzzle); grid.prepare()
+        return HumanSolver(grid: grid, avoidNishio: avoidNishioAndReveal)
+            .solveAndCalculateDifficulty(avoidReveal: avoidNishioAndReveal)
+    }
+}
