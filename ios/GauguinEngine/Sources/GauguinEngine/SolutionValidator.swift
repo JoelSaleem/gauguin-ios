@@ -3,17 +3,21 @@ public enum SolutionValidator {
     public static func firstViolation(in grid: FixtureGrid) -> String? {
         let byNumber = Dictionary(uniqueKeysWithValues: grid.cells.map { ($0.cellNumber, $0) })
 
-        // 1. Latin-square: every row and every column is distinct and shares one digit set.
+        // 1. Latin-rectangle: every row and column is distinct; the longer dimension's lines
+        //    hold the full digit set (gauguin's eachRow/ColumnContainsEachPossibleValue).
         let digitSet = Set(grid.cells.map(\.value))
+        let longestSide = max(grid.variant.width, grid.variant.height)
+        let rowsMustBeFull = grid.variant.width == longestSide
+        let colsMustBeFull = grid.variant.height == longestSide
         for row in 0..<grid.variant.height {
             let values = grid.cells.filter { $0.row == row }.map(\.value)
             if Set(values).count != values.count { return "row \(row) has a duplicate digit" }
-            if Set(values) != digitSet { return "row \(row) digit set mismatch" }
+            if rowsMustBeFull && Set(values) != digitSet { return "row \(row) digit set mismatch" }
         }
         for col in 0..<grid.variant.width {
             let values = grid.cells.filter { $0.column == col }.map(\.value)
             if Set(values).count != values.count { return "column \(col) has a duplicate digit" }
-            if Set(values) != digitSet { return "column \(col) digit set mismatch" }
+            if colsMustBeFull && Set(values) != digitSet { return "column \(col) digit set mismatch" }
         }
 
         // 2. Cage maths (mirrors GridCage.kt).
@@ -39,9 +43,11 @@ public enum SolutionValidator {
             guard values.count == 2 else { return false }
             return abs(values[0] - values[1]) == result
         case .divide:
+            // Mirrors GridCage.isDivideMathsCorrect: result 0 ⇒ exactly one value is 0; else larger == smaller * result.
             guard values.count == 2 else { return false }
-            let hi = max(values[0], values[1]), lo = min(values[0], values[1])
-            return lo != 0 && hi % lo == 0 && hi / lo == result
+            let a = values[0], b = values[1]
+            if result == 0 { return (a == 0) != (b == 0) }
+            return max(a, b) == min(a, b) * result
         }
     }
 }

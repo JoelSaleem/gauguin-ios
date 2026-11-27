@@ -1,0 +1,332 @@
+{
+    "variant": {
+        "width": 5,
+        "height": 6,
+        "showOperators": true,
+        "cageOperation": "OPERATIONS_ADD_SUB",
+        "digitSetting": "FIRST_DIGIT_ZERO",
+        "singleCageUsage": "NO_SINGLE_CAGES"
+    },
+    "cells": [
+        {
+            "cellNumber": 0,
+            "row": 0,
+            "column": 0,
+            "value": 1,
+            "cageId": 0
+        },
+        {
+            "cellNumber": 1,
+            "row": 0,
+            "column": 1,
+            "value": 3,
+            "cageId": 0
+        },
+        {
+            "cellNumber": 2,
+            "row": 0,
+            "column": 2,
+            "value": 0,
+            "cageId": 0
+        },
+        {
+            "cellNumber": 3,
+            "row": 0,
+            "column": 3,
+            "value": 4,
+            "cageId": 1
+        },
+        {
+            "cellNumber": 4,
+            "row": 0,
+            "column": 4,
+            "value": 2,
+            "cageId": 2
+        },
+        {
+            "cellNumber": 5,
+            "row": 1,
+            "column": 0,
+            "value": 5,
+            "cageId": 3
+        },
+        {
+            "cellNumber": 6,
+            "row": 1,
+            "column": 1,
+            "value": 1,
+            "cageId": 4
+        },
+        {
+            "cellNumber": 7,
+            "row": 1,
+            "column": 2,
+            "value": 3,
+            "cageId": 0
+        },
+        {
+            "cellNumber": 8,
+            "row": 1,
+            "column": 3,
+            "value": 2,
+            "cageId": 1
+        },
+        {
+            "cellNumber": 9,
+            "row": 1,
+            "column": 4,
+            "value": 4,
+            "cageId": 2
+        },
+        {
+            "cellNumber": 10,
+            "row": 2,
+            "column": 0,
+            "value": 2,
+            "cageId": 3
+        },
+        {
+            "cellNumber": 11,
+            "row": 2,
+            "column": 1,
+            "value": 0,
+            "cageId": 4
+        },
+        {
+            "cellNumber": 12,
+            "row": 2,
+            "column": 2,
+            "value": 5,
+            "cageId": 5
+        },
+        {
+            "cellNumber": 13,
+            "row": 2,
+            "column": 3,
+            "value": 3,
+            "cageId": 1
+        },
+        {
+            "cellNumber": 14,
+            "row": 2,
+            "column": 4,
+            "value": 1,
+            "cageId": 2
+        },
+        {
+            "cellNumber": 15,
+            "row": 3,
+            "column": 0,
+            "value": 4,
+            "cageId": 6
+        },
+        {
+            "cellNumber": 16,
+            "row": 3,
+            "column": 1,
+            "value": 2,
+            "cageId": 7
+        },
+        {
+            "cellNumber": 17,
+            "row": 3,
+            "column": 2,
+            "value": 1,
+            "cageId": 5
+        },
+        {
+            "cellNumber": 18,
+            "row": 3,
+            "column": 3,
+            "value": 5,
+            "cageId": 5
+        },
+        {
+            "cellNumber": 19,
+            "row": 3,
+            "column": 4,
+            "value": 0,
+            "cageId": 8
+        },
+        {
+            "cellNumber": 20,
+            "row": 4,
+            "column": 0,
+            "value": 0,
+            "cageId": 6
+        },
+        {
+            "cellNumber": 21,
+            "row": 4,
+            "column": 1,
+            "value": 5,
+            "cageId": 7
+        },
+        {
+            "cellNumber": 22,
+            "row": 4,
+            "column": 2,
+            "value": 4,
+            "cageId": 9
+        },
+        {
+            "cellNumber": 23,
+            "row": 4,
+            "column": 3,
+            "value": 1,
+            "cageId": 8
+        },
+        {
+            "cellNumber": 24,
+            "row": 4,
+            "column": 4,
+            "value": 3,
+            "cageId": 8
+        },
+        {
+            "cellNumber": 25,
+            "row": 5,
+            "column": 0,
+            "value": 3,
+            "cageId": 7
+        },
+        {
+            "cellNumber": 26,
+            "row": 5,
+            "column": 1,
+            "value": 4,
+            "cageId": 7
+        },
+        {
+            "cellNumber": 27,
+            "row": 5,
+            "column": 2,
+            "value": 2,
+            "cageId": 9
+        },
+        {
+            "cellNumber": 28,
+            "row": 5,
+            "column": 3,
+            "value": 0,
+            "cageId": 10
+        },
+        {
+            "cellNumber": 29,
+            "row": 5,
+            "column": 4,
+            "value": 5,
+            "cageId": 10
+        }
+    ],
+    "cages": [
+        {
+            "id": 0,
+            "action": "ACTION_ADD",
+            "result": 7,
+            "cellNumbers": [
+                0,
+                1,
+                2,
+                7
+            ]
+        },
+        {
+            "id": 1,
+            "action": "ACTION_ADD",
+            "result": 9,
+            "cellNumbers": [
+                3,
+                8,
+                13
+            ]
+        },
+        {
+            "id": 2,
+            "action": "ACTION_ADD",
+            "result": 7,
+            "cellNumbers": [
+                4,
+                9,
+                14
+            ]
+        },
+        {
+            "id": 3,
+            "action": "ACTION_SUBTRACT",
+            "result": 3,
+            "cellNumbers": [
+                5,
+                10
+            ]
+        },
+        {
+            "id": 4,
+            "action": "ACTION_ADD",
+            "result": 1,
+            "cellNumbers": [
+                6,
+                11
+            ]
+        },
+        {
+            "id": 5,
+            "action": "ACTION_ADD",
+            "result": 11,
+            "cellNumbers": [
+                12,
+                17,
+                18
+            ]
+        },
+        {
+            "id": 6,
+            "action": "ACTION_SUBTRACT",
+            "result": 4,
+            "cellNumbers": [
+                15,
+                20
+            ]
+        },
+        {
+            "id": 7,
+            "action": "ACTION_ADD",
+            "result": 14,
+            "cellNumbers": [
+                16,
+                21,
+                26,
+                25
+            ]
+        },
+        {
+            "id": 8,
+            "action": "ACTION_ADD",
+            "result": 4,
+            "cellNumbers": [
+                19,
+                24,
+                23
+            ]
+        },
+        {
+            "id": 9,
+            "action": "ACTION_SUBTRACT",
+            "result": 2,
+            "cellNumbers": [
+                22,
+                27
+            ]
+        },
+        {
+            "id": 10,
+            "action": "ACTION_SUBTRACT",
+            "result": 5,
+            "cellNumbers": [
+                28,
+                29
+            ]
+        }
+    ],
+    "classicalRating": 24.273702352976443
+}

@@ -7,8 +7,11 @@ import org.piepmeyer.gauguin.creation.GridCreator
 import org.piepmeyer.gauguin.difficulty.GridDifficultyCalculator
 import org.piepmeyer.gauguin.grid.Grid
 import org.piepmeyer.gauguin.grid.GridSize
+import org.piepmeyer.gauguin.options.DigitSetting
 import org.piepmeyer.gauguin.options.GameOptionsVariant
 import org.piepmeyer.gauguin.options.GameVariant
+import org.piepmeyer.gauguin.options.GridCageOperation
+import org.piepmeyer.gauguin.options.SingleCageUsage
 import java.io.File
 
 @Serializable
@@ -67,15 +70,39 @@ fun main() {
     outDir.mkdirs()
     val json = Json { prettyPrint = true }
 
-    val squareSizes = listOf(4, 6, 9)
+    val sizes = listOf(GridSize(4, 4), GridSize(5, 5), GridSize(6, 6), GridSize(5, 6))
     var index = 0
-    for (side in squareSizes) {
-        repeat(10) {
-            val variant = GameVariant(GridSize(side, side), GameOptionsVariant.createClassic())
+
+    // Operator-mode matrix: every digit setting x cage operation x single-cage usage.
+    for (size in sizes) {
+        for (ds in DigitSetting.entries) {
+            for (op in GridCageOperation.entries) {
+                for (usage in listOf(SingleCageUsage.FIXED_NUMBER, SingleCageUsage.DYNAMIC, SingleCageUsage.NO_SINGLE_CAGES)) {
+                    val options =
+                        GameOptionsVariant.createClassic(ds)
+                            .copy(cageOperation = op, singleCageUsage = usage, showOperators = true)
+                    val variant = GameVariant(size, options)
+                    val grid = GridCreator(variant).createRandomizedGridWithCages()
+                    File(outDir, "op_${size.width}x${size.height}_${ds.name}_${op.name}_${usage.name}_$index.json")
+                        .writeText(json.encodeToString(grid.toFixture()))
+                    index++
+                }
+            }
+        }
+    }
+
+    // No-operator mode: operations are hidden, so vary size + digit setting only.
+    for (size in sizes) {
+        for (ds in DigitSetting.entries) {
+            val options =
+                GameOptionsVariant.createClassic(ds)
+                    .copy(cageOperation = GridCageOperation.OPERATIONS_ALL, showOperators = false)
+            val variant = GameVariant(size, options)
             val grid = GridCreator(variant).createRandomizedGridWithCages()
-            File(outDir, "grid_${side}x${side}_${index}.json").writeText(json.encodeToString(grid.toFixture()))
+            File(outDir, "noop_${size.width}x${size.height}_${ds.name}_$index.json")
+                .writeText(json.encodeToString(grid.toFixture()))
             index++
         }
     }
-    println("Wrote $index fixtures to ${outDir.absolutePath}")
+    println("Total $index fixtures.")
 }
