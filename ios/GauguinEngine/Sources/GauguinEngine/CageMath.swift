@@ -2,7 +2,8 @@ public enum CageMath {
     /// Does `values` (in cage-cell order) satisfy `action` with `result`? Mirrors GridCage.kt.
     public static func isSatisfied(_ action: CageAction, values: [Int], result: Int) -> Bool {
         switch action {
-        case .none, .singleAllPossibles: return values.count == 1 && values[0] == result
+        case .none: return values.count == 1 && values[0] == result
+        case .singleAllPossibles: return values.count == 1 // gauguin: non-NONE single cell is always satisfied
         case .add: return values.reduce(0, +) == result
         case .multiply: return values.reduce(1, *) == result
         case .subtract:
