@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "GauguinEngine", targets: ["GauguinEngine"]),
     ],
     targets: [
-        .target(name: "GauguinEngine"),
+        .target(name: "GauguinEngine", resources: [.copy("Resources/difficulty-ratings.yml")]),
         .testTarget(
             name: "GauguinEngineTests",
             dependencies: ["GauguinEngine"],
