@@ -20,14 +20,14 @@ final class SolutionValidationTests: XCTestCase {
             ],
             classicalRating: 1.0
         )
-        XCTAssertNil(SolutionValidator.firstViolation(in: grid))
+        XCTAssertNil(SolutionValidator.firstViolation(in: grid.puzzle))
     }
 
     func testEveryOracleFixtureHasValidSolution() throws {
         let fixtures = try Fixtures.all(in: Bundle.module)
         XCTAssertGreaterThanOrEqual(fixtures.count, 30, "run `./gradlew :fixtures:run` first")
         for (i, grid) in fixtures.enumerated() {
-            XCTAssertNil(SolutionValidator.firstViolation(in: grid), "fixture #\(i) invalid")
+            XCTAssertNil(SolutionValidator.firstViolation(in: grid.puzzle), "fixture #\(i) invalid")
         }
     }
 }
