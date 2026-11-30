@@ -50,6 +50,12 @@ enum StrategyRegistry {
                       strategy: GridEachCageWithPossibleMustIncludePossibleOnce()),
         RegistryEntry(name: "DualLinesPossiblesSum", weight: 100, isNishio: false, strategy: LinesSingleCagePossiblesSumDual()),
         RegistryEntry(name: "OddEvenCheckSumDual", weight: 110, isNishio: false, strategy: OddEvenCheckSumDual()),
+        RegistryEntry(name: "XWing", weight: 120, isNishio: false, strategy: XWing()),
+        RegistryEntry(name: "XWingSameCage", weight: 120, isNishio: false, strategy: XWingSameCage()),
+        RegistryEntry(name: "YWing", weight: 124, isNishio: false, strategy: YWing()),
+        RegistryEntry(name: "PairOfPossiblesExhaustingTwoLines", weight: 125, isNishio: false,
+                      strategy: PairOfPossiblesExhaustingTwoLines()),
+        RegistryEntry(name: "MinMaxSumTwoLines", weight: 130, isNishio: false, strategy: MinMaxSumTwoLines()),
     ]
 }
 
