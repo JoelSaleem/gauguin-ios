@@ -34,6 +34,10 @@ enum StrategyRegistry {
                       strategy: TwoCagesTakeAllPossiblesTwoLines()),
         RegistryEntry(name: "TwoCagesTakeAllPossiblesThreeLines", weight: 79, isNishio: false,
                       strategy: TwoCagesTakeAllPossiblesThreeLines()),
+        RegistryEntry(name: "SingleLinePossiblesSum", weight: 80, isNishio: false, strategy: LineSingleCagePossiblesSumSingle()),
+        RegistryEntry(name: "TwoCellsPossiblesSumSingleLine", weight: 85, isNishio: false, strategy: TwoCellsPossiblesSumSingleLine()),
+        RegistryEntry(name: "TwoCellsPossiblesSumTwoLines", weight: 86, isNishio: false, strategy: TwoCellsPossiblesSumTwoLines()),
+        RegistryEntry(name: "TwoCellsPossiblesSumThreeLines", weight: 87, isNishio: false, strategy: TwoCellsPossiblesSumThreeLines()),
     ]
 }
 

@@ -80,6 +80,8 @@ public final class GridLinesProvider {
         (0..<grid.variant.height).map { GridLine(grid, .row, $0) }
     }
     public func linesWithEachPossibleValue() -> [GridLine] { square ? allLines() : [] } // Plan 3b: rectangular refinement
+    /// Square ⇒ every adjacent group has each possible value, so same as adjacent(). (Plan 3b for rectangular.)
+    public func adjacentWithEachPossibleValue(numberOfLines n: Int) -> [GridLines] { square ? adjacent(numberOfLines: n) : [] }
     public func adjacent(numberOfLines n: Int) -> [GridLines] {
         var out: [GridLines] = []
         for c in 0...(grid.variant.width - n) { out.append(GridLines(grid, (c..<c + n).map { GridLine(grid, .column, $0) })) }

@@ -17,4 +17,5 @@ public final class SolverCache {
     func allLines() -> [GridLine] { linesProvider.allLines() }
     func linesWithEachPossibleValue() -> [GridLine] { linesProvider.linesWithEachPossibleValue() }
     func adjacent(_ n: Int) -> [GridLines] { linesProvider.adjacent(numberOfLines: n) }
+    func adjacentWithEachPossibleValue(_ n: Int) -> [GridLines] { linesProvider.adjacentWithEachPossibleValue(numberOfLines: n) }
 }
