@@ -46,3 +46,7 @@ keystore.properties
 # SwiftPM
 .build/
 .swiftpm/
+
+# Xcode app (XcodeGen-generated project + build output)
+ios/GauguinApp/Gauguin.xcodeproj/
+DerivedData/
