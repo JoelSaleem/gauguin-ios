@@ -28,6 +28,12 @@ enum StrategyRegistry {
         RegistryEntry(name: "NakedTriple", weight: 50, isNishio: false, strategy: NakedTriple()),
         RegistryEntry(name: "NakedQuartet", weight: 60, isNishio: false, strategy: NakedQuartet()),
         RegistryEntry(name: "HiddenPair", weight: 70, isNishio: false, strategy: HiddenPair()),
+        RegistryEntry(name: "SinglePossibleExhaustingTwoLines", weight: 75, isNishio: false,
+                      strategy: SinglePossibleExhaustingTwoLines()),
+        RegistryEntry(name: "TwoCagesTakeAllPossiblesTwoLines", weight: 78, isNishio: false,
+                      strategy: TwoCagesTakeAllPossiblesTwoLines()),
+        RegistryEntry(name: "TwoCagesTakeAllPossiblesThreeLines", weight: 79, isNishio: false,
+                      strategy: TwoCagesTakeAllPossiblesThreeLines()),
     ]
 }
 

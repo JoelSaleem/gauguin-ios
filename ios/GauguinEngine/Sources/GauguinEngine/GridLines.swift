@@ -57,6 +57,7 @@ public final class GridLines {
 
     public func cageCellsInLines(_ cage: Cage) -> [SolverCell] { grid.cageCells(cage).filter { cellSet.contains($0) } }
     public func cageContainedCompletely(_ cage: Cage) -> Bool { grid.cageCells(cage).allSatisfy { cellSet.contains($0) } }
+    public func cagesContainedCompletly() -> [Cage] { cageObjects().filter { cageContainedCompletely($0) } }
 
     /// The combo's values at the cage cells that lie within these lines.
     public func possiblesInLines(_ cage: Cage, _ combo: [Int]) -> [Int] {
