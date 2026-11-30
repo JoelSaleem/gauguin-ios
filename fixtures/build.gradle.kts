@@ -6,6 +6,7 @@ plugins {
 
 dependencies {
     implementation(project(":gauguin-core"))
+    implementation(project(":gauguin-human-solver"))
     implementation(libs.kotlin.serialization)
     implementation(libs.kotlin.coroutines.core)
 }

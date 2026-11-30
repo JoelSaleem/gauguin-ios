@@ -53,7 +53,7 @@ public final class HumanSolver {
                 difficulty += 1000
                 success = false
                 if avoidReveal { break }
-                revealUnsolvedCell(&changedCells)
+                if !revealUnsolvedCell(&changedCells) { break } // non-unique divergence: stop (won't match oracle)
             }
         }
         return HumanResult(success: success, usedNishio: usedNishio, difficulty: difficulty)
@@ -66,9 +66,12 @@ public final class HumanSolver {
         return nil
     }
 
-    private func revealUnsolvedCell(_ changedCells: inout [SolverCell]) {
-        let target = grid.cells.filter { !$0.isUserValueSet }.min { $0.possibles.count < $1.possibles.count }!
+    /// Reveals the unset cell with fewest possibles; returns false if none remain (non-unique divergence).
+    private func revealUnsolvedCell(_ changedCells: inout [SolverCell]) -> Bool {
+        guard let target = grid.cells.filter({ !$0.isUserValueSet }).min(by: { $0.possibles.count < $1.possibles.count })
+        else { return false }
         changedCells = grid.setUserValueAndRemovePossibles(target, target.value)
+        return true
     }
 }
 

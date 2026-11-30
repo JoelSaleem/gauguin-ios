@@ -12,57 +12,57 @@
             "cellNumber": 0,
             "row": 0,
             "column": 0,
-            "value": 1,
+            "value": 11,
             "cageId": 0
         },
         {
             "cellNumber": 1,
             "row": 0,
             "column": 1,
-            "value": 7,
+            "value": 3,
             "cageId": 0
         },
         {
             "cellNumber": 2,
             "row": 0,
             "column": 2,
-            "value": 3,
+            "value": 2,
             "cageId": 1
         },
         {
             "cellNumber": 3,
             "row": 0,
             "column": 3,
-            "value": 11,
-            "cageId": 1
+            "value": 7,
+            "cageId": 2
         },
         {
             "cellNumber": 4,
             "row": 0,
             "column": 4,
-            "value": 2,
+            "value": 5,
             "cageId": 2
         },
         {
             "cellNumber": 5,
             "row": 0,
             "column": 5,
-            "value": 5,
-            "cageId": 2
+            "value": 1,
+            "cageId": 3
         },
         {
             "cellNumber": 6,
             "row": 1,
             "column": 0,
-            "value": 7,
-            "cageId": 0
+            "value": 5,
+            "cageId": 4
         },
         {
             "cellNumber": 7,
             "row": 1,
             "column": 1,
-            "value": 5,
-            "cageId": 3
+            "value": 11,
+            "cageId": 0
         },
         {
             "cellNumber": 8,
@@ -75,314 +75,1142 @@
             "cellNumber": 9,
             "row": 1,
             "column": 3,
-            "value": 2,
-            "cageId": 1
+            "value": 3,
+            "cageId": 5
         },
         {
             "cellNumber": 10,
             "row": 1,
             "column": 4,
-            "value": 11,
+            "value": 7,
             "cageId": 2
         },
         {
             "cellNumber": 11,
             "row": 1,
             "column": 5,
-            "value": 3,
-            "cageId": 2
+            "value": 2,
+            "cageId": 3
         },
         {
             "cellNumber": 12,
             "row": 2,
             "column": 0,
             "value": 2,
-            "cageId": 0
+            "cageId": 4
         },
         {
             "cellNumber": 13,
             "row": 2,
             "column": 1,
-            "value": 11,
-            "cageId": 3
+            "value": 7,
+            "cageId": 1
         },
         {
             "cellNumber": 14,
             "row": 2,
             "column": 2,
             "value": 5,
-            "cageId": 3
+            "cageId": 1
         },
         {
             "cellNumber": 15,
             "row": 2,
             "column": 3,
-            "value": 7,
-            "cageId": 4
+            "value": 1,
+            "cageId": 5
         },
         {
             "cellNumber": 16,
             "row": 2,
             "column": 4,
-            "value": 3,
+            "value": 11,
             "cageId": 5
         },
         {
             "cellNumber": 17,
             "row": 2,
             "column": 5,
-            "value": 1,
-            "cageId": 5
+            "value": 3,
+            "cageId": 6
         },
         {
             "cellNumber": 18,
             "row": 3,
             "column": 0,
             "value": 3,
-            "cageId": 6
+            "cageId": 7
         },
         {
             "cellNumber": 19,
             "row": 3,
             "column": 1,
-            "value": 2,
+            "value": 1,
             "cageId": 7
         },
         {
             "cellNumber": 20,
             "row": 3,
             "column": 2,
-            "value": 7,
-            "cageId": 7
+            "value": 11,
+            "cageId": 8
         },
         {
             "cellNumber": 21,
             "row": 3,
             "column": 3,
             "value": 5,
-            "cageId": 4
+            "cageId": 8
         },
         {
             "cellNumber": 22,
             "row": 3,
             "column": 4,
-            "value": 1,
-            "cageId": 8
+            "value": 2,
+            "cageId": 6
         },
         {
             "cellNumber": 23,
             "row": 3,
             "column": 5,
-            "value": 11,
-            "cageId": 5
+            "value": 7,
+            "cageId": 6
         },
         {
             "cellNumber": 24,
             "row": 4,
             "column": 0,
-            "value": 11,
-            "cageId": 6
+            "value": 7,
+            "cageId": 9
         },
         {
             "cellNumber": 25,
             "row": 4,
             "column": 1,
-            "value": 1,
-            "cageId": 6
+            "value": 5,
+            "cageId": 9
         },
         {
             "cellNumber": 26,
             "row": 4,
             "column": 2,
-            "value": 2,
-            "cageId": 4
+            "value": 3,
+            "cageId": 8
         },
         {
             "cellNumber": 27,
             "row": 4,
             "column": 3,
-            "value": 3,
-            "cageId": 4
+            "value": 2,
+            "cageId": 8
         },
         {
             "cellNumber": 28,
             "row": 4,
             "column": 4,
-            "value": 5,
-            "cageId": 8
+            "value": 1,
+            "cageId": 10
         },
         {
             "cellNumber": 29,
             "row": 4,
             "column": 5,
-            "value": 7,
-            "cageId": 9
+            "value": 11,
+            "cageId": 10
         },
         {
             "cellNumber": 30,
             "row": 5,
             "column": 0,
-            "value": 5,
-            "cageId": 10
+            "value": 1,
+            "cageId": 11
         },
         {
             "cellNumber": 31,
             "row": 5,
             "column": 1,
-            "value": 3,
-            "cageId": 10
+            "value": 2,
+            "cageId": 11
         },
         {
             "cellNumber": 32,
             "row": 5,
             "column": 2,
-            "value": 11,
-            "cageId": 11
+            "value": 7,
+            "cageId": 12
         },
         {
             "cellNumber": 33,
             "row": 5,
             "column": 3,
-            "value": 1,
-            "cageId": 11
+            "value": 11,
+            "cageId": 12
         },
         {
             "cellNumber": 34,
             "row": 5,
             "column": 4,
-            "value": 7,
-            "cageId": 11
+            "value": 3,
+            "cageId": 10
         },
         {
             "cellNumber": 35,
             "row": 5,
             "column": 5,
-            "value": 2,
-            "cageId": 9
+            "value": 5,
+            "cageId": 10
         }
     ],
     "cages": [
         {
             "id": 0,
-            "action": "ACTION_ADD",
-            "result": 17,
+            "action": "ACTION_MULTIPLY",
+            "result": 363,
             "cellNumbers": [
                 0,
-                6,
-                12,
-                1
+                1,
+                7
             ]
         },
         {
             "id": 1,
-            "action": "ACTION_ADD",
-            "result": 17,
+            "action": "ACTION_MULTIPLY",
+            "result": 70,
             "cellNumbers": [
                 2,
-                3,
                 8,
-                9
+                14,
+                13
             ]
         },
         {
             "id": 2,
-            "action": "ACTION_ADD",
-            "result": 21,
+            "action": "ACTION_MULTIPLY",
+            "result": 245,
             "cellNumbers": [
+                3,
                 4,
-                5,
-                10,
-                11
+                10
             ]
         },
         {
             "id": 3,
             "action": "ACTION_MULTIPLY",
-            "result": 275,
+            "result": 2,
             "cellNumbers": [
-                7,
-                13,
-                14
+                5,
+                11
             ]
         },
         {
             "id": 4,
-            "action": "ACTION_ADD",
-            "result": 17,
+            "action": "ACTION_MULTIPLY",
+            "result": 10,
             "cellNumbers": [
-                15,
-                21,
-                27,
-                26
+                6,
+                12
             ]
         },
         {
             "id": 5,
-            "action": "ACTION_MULTIPLY",
-            "result": 33,
+            "action": "ACTION_ADD",
+            "result": 15,
             "cellNumbers": [
-                16,
-                17,
-                23
+                9,
+                15,
+                16
             ]
         },
         {
             "id": 6,
-            "action": "ACTION_ADD",
-            "result": 15,
+            "action": "ACTION_MULTIPLY",
+            "result": 42,
             "cellNumbers": [
-                18,
-                24,
-                25
+                17,
+                23,
+                22
             ]
         },
         {
             "id": 7,
             "action": "ACTION_ADD",
-            "result": 9,
+            "result": 4,
             "cellNumbers": [
-                19,
-                20
+                18,
+                19
             ]
         },
         {
             "id": 8,
             "action": "ACTION_MULTIPLY",
-            "result": 5,
+            "result": 330,
             "cellNumbers": [
-                22,
-                28
+                20,
+                21,
+                26,
+                27
             ]
         },
         {
             "id": 9,
             "action": "ACTION_ADD",
-            "result": 9,
+            "result": 12,
             "cellNumbers": [
-                29,
-                35
+                24,
+                25
             ]
         },
         {
             "id": 10,
             "action": "ACTION_ADD",
-            "result": 8,
+            "result": 20,
+            "cellNumbers": [
+                28,
+                29,
+                34,
+                35
+            ]
+        },
+        {
+            "id": 11,
+            "action": "ACTION_MULTIPLY",
+            "result": 2,
             "cellNumbers": [
                 30,
                 31
             ]
         },
         {
-            "id": 11,
+            "id": 12,
             "action": "ACTION_MULTIPLY",
             "result": 77,
             "cellNumbers": [
                 32,
-                33,
-                34
+                33
             ]
         }
     ],
-    "classicalRating": 25.493287045196805,
-    "difficultyBand": "EXTREME"
+    "classicalRating": 19.37662434174219,
+    "difficultyBand": "EASY",
+    "humanTrace": {
+        "difficulty": 592,
+        "success": true,
+        "usedNishio": true,
+        "steps": [
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    0
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    0
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    0
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    0
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    0
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    12,
+                    18,
+                    24,
+                    30
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    1
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    1
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    1
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    1
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    7,
+                    13,
+                    19,
+                    25,
+                    31
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    7
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    7
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    7
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    7
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    13,
+                    19,
+                    25,
+                    31
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    8
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    14
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    14
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    3
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    3
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    3
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    3,
+                    2,
+                    4,
+                    5,
+                    9,
+                    15,
+                    21,
+                    27,
+                    33
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    4
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    4
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    4,
+                    2,
+                    5,
+                    10,
+                    16,
+                    22,
+                    28,
+                    34
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    10
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    10
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    10
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    10,
+                    6,
+                    8,
+                    11,
+                    16,
+                    22,
+                    28,
+                    34
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    11
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    11
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    6
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    6
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    12
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    12
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    12
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    9
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    15
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    15
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    17
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    17
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    17
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    23
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    23
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    23
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    22
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    22
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    18
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    18
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    18
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    18
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    18,
+                    20,
+                    21,
+                    22,
+                    23,
+                    24,
+                    30
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    22,
+                    16,
+                    19,
+                    20,
+                    21,
+                    23,
+                    28,
+                    34
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    23,
+                    17,
+                    19,
+                    20,
+                    29,
+                    35
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    9
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    17
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    17,
+                    15,
+                    16,
+                    29,
+                    35
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    9
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    9,
+                    27,
+                    33
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    19
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    19,
+                    13,
+                    20,
+                    21,
+                    25,
+                    31
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    26
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    26
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    26
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    26
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    26
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    26,
+                    28,
+                    32
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    27
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    27
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    27
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    27,
+                    24,
+                    25,
+                    29,
+                    33
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    24
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    34
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    34
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    34
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    35
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    30
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    30
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    30
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    30,
+                    32,
+                    33,
+                    35
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    31
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    31
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    31,
+                    13,
+                    32
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    32
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    32
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    32,
+                    14
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    13
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    13,
+                    25
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    25,
+                    24,
+                    29
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    24
+                ]
+            },
+            {
+                "strategy": "RemovePossibleWithoutCombination",
+                "weight": 4,
+                "changed": [
+                    35
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    35,
+                    33
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    33,
+                    15,
+                    21
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    15,
+                    14,
+                    16
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    16,
+                    28
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    21,
+                    20
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    20
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    28,
+                    29
+                ]
+            },
+            {
+                "strategy": "SinglePossibleInCell",
+                "weight": 2,
+                "changed": [
+                    29
+                ]
+            },
+            {
+                "strategy": "NishioWithPairs",
+                "weight": 250,
+                "changed": [
+                    2,
+                    5,
+                    6,
+                    8,
+                    11,
+                    12,
+                    14
+                ]
+            }
+        ]
+    }
 }
