@@ -22,6 +22,25 @@ final class HumanDifficultyParityTests: XCTestCase {
         XCTAssertGreaterThanOrEqual(matches, parityBaseline, "regression: fewer fixtures match than the ratchet baseline")
     }
 
+    /// Diagnostic only (NOT asserted): Swift Set iteration is per-run randomized so this wobbles ±~30,
+    /// but a correct new strategy batch bumps it by hundreds — eyeball it while porting.
+    func testTraceStepPrefixDiagnostic() throws {
+        let fixtures = try Fixtures.all(in: Bundle.module).filter { $0.humanTrace != nil }
+        var totalMatched = 0
+        for grid in fixtures {
+            let oracle = grid.humanTrace!.steps
+            let g = SolverGrid(puzzle: grid.puzzle); g.prepare()
+            let solver = HumanSolver(grid: g)
+            _ = solver.solveAndCalculateDifficulty()
+            var k = 0
+            while k < min(solver.trace.count, oracle.count),
+                  solver.trace[k].strategy == oracle[k].strategy,
+                  solver.trace[k].changed.sorted() == oracle[k].changed.sorted() { k += 1 }
+            totalMatched += k
+        }
+        print("TRACE PREFIX DIAGNOSTIC: \(totalMatched) steps (noisy; eyeball for big jumps)")
+    }
+
     /// Debug aid: for the first fixture whose difficulty diverges, name the first mismatching trace step.
     func testReportFirstDivergence() throws {
         let fixtures = try Fixtures.all(in: Bundle.module).filter { $0.humanTrace != nil }

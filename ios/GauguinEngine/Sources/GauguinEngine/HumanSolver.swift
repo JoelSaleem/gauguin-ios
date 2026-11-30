@@ -38,6 +38,10 @@ enum StrategyRegistry {
         RegistryEntry(name: "TwoCellsPossiblesSumSingleLine", weight: 85, isNishio: false, strategy: TwoCellsPossiblesSumSingleLine()),
         RegistryEntry(name: "TwoCellsPossiblesSumTwoLines", weight: 86, isNishio: false, strategy: TwoCellsPossiblesSumTwoLines()),
         RegistryEntry(name: "TwoCellsPossiblesSumThreeLines", weight: 87, isNishio: false, strategy: TwoCellsPossiblesSumThreeLines()),
+        RegistryEntry(name: "GridNumberOfCagesWithPossibleForcesPossibleInCage", weight: 89, isNishio: false,
+                      strategy: GridNumberOfCagesWithPossibleForcesPossibleInCage()),
+        RegistryEntry(name: "MinMaxSumOneLine", weight: 89, isNishio: false, strategy: MinMaxSumOneLine()),
+        RegistryEntry(name: "OddEvenCheckSumSingle", weight: 90, isNishio: false, strategy: OddEvenCheckSumSingle()),
     ]
 }
 
