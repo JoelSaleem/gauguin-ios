@@ -16,6 +16,8 @@ enum StrategyRegistry {
     /// MUST stay in gauguin's HumanSolverStrategies order. Append entries as strategies are ported (Task G).
     static let all: [RegistryEntry] = [
         RegistryEntry(name: "SinglePossibleInCell", weight: 2, isNishio: false, strategy: SinglePossibleInCell()),
+        RegistryEntry(name: "RemovePossibleWithoutCombination", weight: 4, isNishio: false, strategy: RemovePossibleWithoutCombination()),
+        RegistryEntry(name: "SinglePossibleInLine", weight: 5, isNishio: false, strategy: SinglePossibleInLine()),
     ]
 }
 
