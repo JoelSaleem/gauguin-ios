@@ -18,6 +18,9 @@ enum StrategyRegistry {
         RegistryEntry(name: "SinglePossibleInCell", weight: 2, isNishio: false, strategy: SinglePossibleInCell()),
         RegistryEntry(name: "RemovePossibleWithoutCombination", weight: 4, isNishio: false, strategy: RemovePossibleWithoutCombination()),
         RegistryEntry(name: "SinglePossibleInLine", weight: 5, isNishio: false, strategy: SinglePossibleInLine()),
+        RegistryEntry(name: "RemoveImpossibleCombinationInLineBecauseOfSingleCell", weight: 25, isNishio: false,
+                      strategy: RemoveImpossibleCombinationInLine()),
+        RegistryEntry(name: "NakedPair", weight: 25, isNishio: false, strategy: NakedPair()),
     ]
 }
 

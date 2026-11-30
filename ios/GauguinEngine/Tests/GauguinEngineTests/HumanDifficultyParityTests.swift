@@ -2,7 +2,7 @@ import XCTest
 @testable import GauguinEngine
 
 /// Ratchets up as strategies are ported (Task G). Target = all with-trace fixtures once all 37 land.
-private let parityBaseline = 68
+private let parityBaseline = 74
 
 final class HumanDifficultyParityTests: XCTestCase {
     func testHumanDifficultyMatchesOracle() throws {
