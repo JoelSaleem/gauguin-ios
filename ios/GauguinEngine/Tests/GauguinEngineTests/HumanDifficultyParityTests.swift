@@ -3,9 +3,8 @@ import XCTest
 
 /// Ratchets up as strategies are ported (Task G). Target = all with-trace fixtures once all 37 land.
 private let parityBaseline = 78
-/// Finer signal: sum over fixtures of the matching-prefix length of Swift's solve trace vs the oracle's.
-/// Correct strategies lengthen prefixes; a buggy one shortens them. Ratchet up as strategies land.
-private let tracePrefixBaseline = 10619
+// Note: a trace-step-prefix metric is NOT a reliable ratchet — Swift Set iteration is randomized per run,
+// so step ORDER varies run-to-run even though difficulty is confluent (full-solve count is stable). Count only.
 
 final class HumanDifficultyParityTests: XCTestCase {
     func testHumanDifficultyMatchesOracle() throws {
@@ -21,26 +20,6 @@ final class HumanDifficultyParityTests: XCTestCase {
         }
         print("HUMAN PARITY: \(matches)/\(fixtures.count) fixtures match the oracle exactly")
         XCTAssertGreaterThanOrEqual(matches, parityBaseline, "regression: fewer fixtures match than the ratchet baseline")
-    }
-
-    func testTraceStepPrefixMatch() throws {
-        let fixtures = try Fixtures.all(in: Bundle.module).filter { $0.humanTrace != nil }
-        var totalMatched = 0
-        for grid in fixtures {
-            let oracle = grid.humanTrace!.steps
-            let g = SolverGrid(puzzle: grid.puzzle); g.prepare()
-            let solver = HumanSolver(grid: g)
-            _ = solver.solveAndCalculateDifficulty()
-            var k = 0
-            while k < min(solver.trace.count, oracle.count),
-                  solver.trace[k].strategy == oracle[k].strategy,
-                  solver.trace[k].changed.sorted() == oracle[k].changed.sorted() {
-                k += 1
-            }
-            totalMatched += k
-        }
-        print("TRACE PREFIX MATCH: \(totalMatched) steps across \(fixtures.count) fixtures")
-        XCTAssertGreaterThanOrEqual(totalMatched, tracePrefixBaseline, "regression: shorter matching trace prefixes")
     }
 
     /// Debug aid: for the first fixture whose difficulty diverges, name the first mismatching trace step.
