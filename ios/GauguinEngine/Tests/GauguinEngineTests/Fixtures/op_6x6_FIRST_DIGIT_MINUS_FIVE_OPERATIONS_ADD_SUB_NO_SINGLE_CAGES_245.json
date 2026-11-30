@@ -1028,13 +1028,13 @@
                 "strategy": "DetectPossibleUsedInLinesByOtherCagesDualLines",
                 "weight": 98,
                 "changed": [
-                    21,
-                    27,
-                    33,
                     14,
                     20,
                     26,
-                    32
+                    32,
+                    21,
+                    27,
+                    33
                 ]
             },
             {

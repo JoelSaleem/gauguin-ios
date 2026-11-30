@@ -821,11 +821,11 @@
                 "strategy": "DetectPossibleUsedInLinesByOtherCagesDualLines",
                 "weight": 98,
                 "changed": [
+                    22,
+                    34,
                     11,
                     17,
-                    23,
-                    22,
-                    34
+                    23
                 ]
             },
             {
