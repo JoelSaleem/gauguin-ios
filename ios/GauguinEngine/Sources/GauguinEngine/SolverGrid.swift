@@ -52,4 +52,30 @@ public final class SolverGrid {
         }
         return changed
     }
+
+    /// A deep copy carrying the current solving state (userValue / possibles) — for trial solving (Nishio).
+    func copyForTrial() -> SolverGrid {
+        let snapshot = cells.map {
+            Cell(cellNumber: $0.cellNumber, row: $0.row, column: $0.column, value: $0.value, cageId: $0.cageId)
+        }
+        let copy = SolverGrid(puzzle: Puzzle(variant: variant, cells: snapshot, cages: cages))
+        for c in cells {
+            let tc = copy.cell(c.cellNumber)
+            if let uv = c.userValue { tc.userValue = uv; tc.possibles = [] } else { tc.possibles = c.possibles }
+        }
+        return copy
+    }
+
+    /// Mirrors GridCage.isUserMathCorrect: an incomplete cage is OK; a full one must satisfy its maths.
+    func isUserMathCorrect(_ cage: Cage) -> Bool {
+        let cc = cageCells(cage)
+        if cc.contains(where: { !$0.isUserValueSet }) { return true }
+        if cc.count == 1 { return cage.action == .none ? (cc[0].userValue == cc[0].value) : true }
+        let values = cc.map { $0.userValue! }
+        if variant.showOperators { return CageMath.isSatisfied(cage.action, values: values, result: cage.result) }
+        return CageMath.isSatisfied(.add, values: values, result: cage.result)
+            || CageMath.isSatisfied(.multiply, values: values, result: cage.result)
+            || CageMath.isSatisfied(.subtract, values: values, result: cage.result)
+            || CageMath.isSatisfied(.divide, values: values, result: cage.result)
+    }
 }

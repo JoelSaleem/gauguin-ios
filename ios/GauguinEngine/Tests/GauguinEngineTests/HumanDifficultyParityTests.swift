@@ -1,10 +1,9 @@
 import XCTest
 @testable import GauguinEngine
 
-/// Ratchets up as strategies are ported (Task G). Target = all with-trace fixtures once all 37 land.
-private let parityBaseline = 78
-// Note: a trace-step-prefix metric is NOT a reliable ratchet — Swift Set iteration is randomized per run,
-// so step ORDER varies run-to-run even though difficulty is confluent (full-solve count is stable). Count only.
+// All 37 strategies ported: every with-trace fixture must match the oracle's humanDifficulty exactly.
+// (A trace-step-prefix metric is NOT usable as a check — Swift Set iteration is per-run randomized, so step
+// ORDER varies run-to-run even though the difficulty is confluent.)
 
 final class HumanDifficultyParityTests: XCTestCase {
     func testHumanDifficultyMatchesOracle() throws {
@@ -19,7 +18,7 @@ final class HumanDifficultyParityTests: XCTestCase {
             }
         }
         print("HUMAN PARITY: \(matches)/\(fixtures.count) fixtures match the oracle exactly")
-        XCTAssertGreaterThanOrEqual(matches, parityBaseline, "regression: fewer fixtures match than the ratchet baseline")
+        XCTAssertEqual(matches, fixtures.count, "every with-trace fixture should match the oracle's humanDifficulty")
     }
 
     /// Diagnostic only (NOT asserted): Swift Set iteration is per-run randomized so this wobbles ±~30,

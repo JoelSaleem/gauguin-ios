@@ -73,15 +73,36 @@ public final class GridLines {
 public final class GridLinesProvider {
     private let grid: SolverGrid
     public init(grid: SolverGrid) { self.grid = grid }
-    private var square: Bool { grid.variant.width == grid.variant.height } // square ⇒ every line is full
 
     public func allLines() -> [GridLine] {
         (0..<grid.variant.width).map { GridLine(grid, .column, $0) } +
         (0..<grid.variant.height).map { GridLine(grid, .row, $0) }
     }
-    public func linesWithEachPossibleValue() -> [GridLine] { square ? allLines() : [] } // Plan 3b: rectangular refinement
-    /// Square ⇒ every adjacent group has each possible value, so same as adjacent(). (Plan 3b for rectangular.)
-    public func adjacentWithEachPossibleValue(numberOfLines n: Int) -> [GridLines] { square ? adjacent(numberOfLines: n) : [] }
+    /// Lines that contain every possible value: gauguin's rule — columns if height is the longer side,
+    /// rows if width is (both for a square).
+    public func linesWithEachPossibleValue() -> [GridLine] {
+        let longest = max(grid.variant.width, grid.variant.height)
+        var out: [GridLine] = []
+        if grid.variant.height == longest { out += (0..<grid.variant.width).map { GridLine(grid, .column, $0) } }
+        if grid.variant.width == longest { out += (0..<grid.variant.height).map { GridLine(grid, .row, $0) } }
+        return out
+    }
+
+    public func adjacentWithEachPossibleValue(numberOfLines n: Int) -> [GridLines] {
+        let longest = max(grid.variant.width, grid.variant.height)
+        var out: [GridLines] = []
+        if grid.variant.height == longest {
+            for c in 0..<max(0, grid.variant.width - n + 1) {
+                out.append(GridLines(grid, (c..<c + n).map { GridLine(grid, .column, $0) }))
+            }
+        }
+        if grid.variant.width == longest {
+            for r in 0..<max(0, grid.variant.height - n + 1) {
+                out.append(GridLines(grid, (r..<r + n).map { GridLine(grid, .row, $0) }))
+            }
+        }
+        return out
+    }
     public func adjacent(numberOfLines n: Int) -> [GridLines] {
         var out: [GridLines] = []
         for c in 0...(grid.variant.width - n) { out.append(GridLines(grid, (c..<c + n).map { GridLine(grid, .column, $0) })) }
