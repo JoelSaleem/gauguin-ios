@@ -10,8 +10,8 @@ Status of the from-scratch Swift/SwiftUI port (roadmap: `docs/superpowers/plans/
 | 2 | Variant model + **classical-rating** parity over the full variant matrix (1e-9) | ✅ done |
 | 3 | Square **generator** (backtracking Latin square + cage formation + uniqueness) | ✅ done (3b rectangular deferred) |
 | 5 | **Difficulty bands** from bundled thresholds + generate-in-band | ✅ done |
-| 4 | **Human solver** `humanDifficulty` parity (37 strategies) | 🟡 framework + 20/37 strategies (78/189 fixtures exact) |
-| 6 | **SwiftUI app** (play/difficulty/marks/undo/save-resume/win) | 🟡 engine logic tested; app source written, not yet built |
+| 4 | **Human solver** `humanDifficulty` parity (37 strategies) | ✅ done — all 37 strategies, 189/189 fixtures exact |
+| 6 | **SwiftUI app** (play/difficulty/marks/undo/save-resume/win) | 🟡 engine logic tested; app source written, not yet built (needs Xcode env) |
 
 ## How it's verified
 
@@ -33,14 +33,15 @@ Status of the from-scratch Swift/SwiftUI port (roadmap: `docs/superpowers/plans/
 
 ## Remaining work
 
-### Plan 4 — port the last 17 strategies (registry order in `HumanSolverStrategies.kt`)
-Done idx0–19. Next idx20→: Detect(Possibles/Possible)…DualLines, GridEachCageWithPossibleMustIncludePossibleOnce,
-LinesSingleCagePossiblesSumDual, OddEvenCheckSumDual, XWing, XWingSameCage, YWing, PairOfPossiblesExhaustingTwoLines,
-MinMaxSumTwoLines, LinesSingleCagePossiblesSumTriple, OddEvenCheckSumTriple, GridSumEnforcesCageSum,
-OddEvenCheckGridSum, MinMaxSumThreeLines, **NishioWithPairs, AdvancedNishioWithPairs**.
-The parity count (`HumanDifficultyParityTests`, currently 78/189) is flat until Nishio lands — port the rest as one
-batch, then the count jumps; localize any bug with `testReportFirstDivergence`. (Two/Three/Dual/Triple structs for the
-sum/odd-even/minmax families are already defined — just register them at their indices.)
+### Plan 4 — DONE ✅
+All 37 strategies ported; `HumanDifficultyParityTests` asserts 189/189 fixtures match the oracle's `humanDifficulty`.
+**Caveat:** full `swift test` is now ~20 min (the parity test runs the Nishio trial-solver over 189 fixtures); trim/
+filter the fixture set if that becomes painful.
+
+### Engine follow-up — Plan 3b (rectangular generator), deferred
+The square `Generator` (Plan 3) doesn't generate rectangular grids (gauguin uses a separate merging algorithm,
+`gauguin-grid-creation-via-merge`). The rest of the engine (rating, bands, human solver, validator) already handles
+rectangular. Only needed if the app offers rectangular new-games.
 
 ### Plan 6 — build the app (needs a full Xcode environment, not this sandbox)
 Source is complete in `ios/GauguinApp/Sources/` + `project.yml`. See `ios/GauguinApp/SETUP.md`:
