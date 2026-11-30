@@ -28,10 +28,45 @@ public final class GridLine: Hashable {
 public final class GridLines {
     public let lines: [GridLine]
     private let grid: SolverGrid
-    init(_ grid: SolverGrid, _ lines: [GridLine]) { self.grid = grid; self.lines = lines }
-    public func cells() -> Set<SolverCell> { Set(lines.flatMap { $0.cells() }) }
-    public func cageCellsInLines(_ cage: Cage) -> [SolverCell] { grid.cageCells(cage).filter { cells().contains($0) } }
-    public func cageContainedCompletely(_ cage: Cage) -> Bool { grid.cageCells(cage).allSatisfy { cells().contains($0) } }
+    private let orderedCells: [SolverCell]
+    private let cellSet: Set<SolverCell>
+
+    init(_ grid: SolverGrid, _ lines: [GridLine]) {
+        self.grid = grid
+        self.lines = lines
+        var seen = Set<SolverCell>()
+        var ordered: [SolverCell] = []
+        for l in lines { for c in l.cells() where seen.insert(c).inserted { ordered.append(c) } }
+        orderedCells = ordered
+        cellSet = seen
+    }
+
+    public func cells() -> [SolverCell] { orderedCells }
+    public func contains(_ c: SolverCell) -> Bool { cellSet.contains(c) }
+
+    /// Unique cages touching these lines, in cell order.
+    public func cageObjects() -> [Cage] {
+        var seen = Set<Int>()
+        var result: [Cage] = []
+        for c in orderedCells {
+            let cage = grid.cageOf(c)
+            if seen.insert(cage.id).inserted { result.append(cage) }
+        }
+        return result
+    }
+
+    public func cageCellsInLines(_ cage: Cage) -> [SolverCell] { grid.cageCells(cage).filter { cellSet.contains($0) } }
+    public func cageContainedCompletely(_ cage: Cage) -> Bool { grid.cageCells(cage).allSatisfy { cellSet.contains($0) } }
+
+    /// The combo's values at the cage cells that lie within these lines.
+    public func possiblesInLines(_ cage: Cage, _ combo: [Int]) -> [Int] {
+        let cc = grid.cageCells(cage)
+        return cc.indices.filter { cellSet.contains(cc[$0]) }.map { combo[$0] }
+    }
+
+    public func allPossiblesInLines(_ cage: Cage, _ cache: SolverCache) -> [[Int]] {
+        cache.possibles(cage).map { possiblesInLines(cage, $0) }
+    }
 }
 
 public final class GridLinesProvider {

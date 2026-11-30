@@ -27,6 +27,7 @@ enum StrategyRegistry {
                       strategy: PossibleMustBeContainedInSingleCageInLineDeleteFromOtherCages()),
         RegistryEntry(name: "NakedTriple", weight: 50, isNishio: false, strategy: NakedTriple()),
         RegistryEntry(name: "NakedQuartet", weight: 60, isNishio: false, strategy: NakedQuartet()),
+        RegistryEntry(name: "HiddenPair", weight: 70, isNishio: false, strategy: HiddenPair()),
     ]
 }
 
