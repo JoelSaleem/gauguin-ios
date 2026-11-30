@@ -11,6 +11,16 @@ public final class GridLine: Hashable {
     public func contains(_ c: SolverCell) -> Bool { type == .row ? c.row == index : c.column == index }
     public func cells() -> [SolverCell] { grid.cells.filter { contains($0) } }
     public func cages() -> Set<Int> { Set(cells().map { grid.cageOf($0).id }) }
+    /// Unique cages touching the line, in first-appearance (cell) order.
+    public func cageObjects() -> [Cage] {
+        var seen = Set<Int>()
+        var result: [Cage] = []
+        for c in cells() {
+            let cage = grid.cageOf(c)
+            if seen.insert(cage.id).inserted { result.append(cage) }
+        }
+        return result
+    }
     public static func == (a: GridLine, b: GridLine) -> Bool { a.type == b.type && a.index == b.index }
     public func hash(into h: inout Hasher) { h.combine(type); h.combine(index) }
 }

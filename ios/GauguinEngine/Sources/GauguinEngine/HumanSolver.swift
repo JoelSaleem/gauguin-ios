@@ -21,6 +21,12 @@ enum StrategyRegistry {
         RegistryEntry(name: "RemoveImpossibleCombinationInLineBecauseOfSingleCell", weight: 25, isNishio: false,
                       strategy: RemoveImpossibleCombinationInLine()),
         RegistryEntry(name: "NakedPair", weight: 25, isNishio: false, strategy: NakedPair()),
+        RegistryEntry(name: "PossibleMustBeContainedInSingleCageInLine", weight: 35, isNishio: false,
+                      strategy: PossibleMustBeContainedInSingleCageInLine()),
+        RegistryEntry(name: "PossibleMustBeContainedInSingleCageInLineDeleteFromOtherCages", weight: 38, isNishio: false,
+                      strategy: PossibleMustBeContainedInSingleCageInLineDeleteFromOtherCages()),
+        RegistryEntry(name: "NakedTriple", weight: 50, isNishio: false, strategy: NakedTriple()),
+        RegistryEntry(name: "NakedQuartet", weight: 60, isNishio: false, strategy: NakedQuartet()),
     ]
 }
 

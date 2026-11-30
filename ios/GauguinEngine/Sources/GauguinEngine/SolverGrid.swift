@@ -26,6 +26,7 @@ public final class SolverGrid {
     }
 
     public func cell(_ number: Int) -> SolverCell { byNumber[number]! }
+    public func cage(id: Int) -> Cage { cageById[id]! }
     public func cageOf(_ c: SolverCell) -> Cage { cageById[c.cageId]! }
     public func cageCells(_ cage: Cage) -> [SolverCell] { cage.cellNumbers.map { byNumber[$0]! } }
     public var digitSet: [Int] { digits }
