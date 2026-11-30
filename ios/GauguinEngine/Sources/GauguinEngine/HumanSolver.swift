@@ -42,6 +42,14 @@ enum StrategyRegistry {
                       strategy: GridNumberOfCagesWithPossibleForcesPossibleInCage()),
         RegistryEntry(name: "MinMaxSumOneLine", weight: 89, isNishio: false, strategy: MinMaxSumOneLine()),
         RegistryEntry(name: "OddEvenCheckSumSingle", weight: 90, isNishio: false, strategy: OddEvenCheckSumSingle()),
+        RegistryEntry(name: "DetectPossiblesBreakingOtherCagesPossiblesDualLines", weight: 95, isNishio: false,
+                      strategy: DetectPossiblesBreakingOtherCagesPossiblesDualLines()),
+        RegistryEntry(name: "DetectPossibleUsedInLinesByOtherCagesDualLines", weight: 98, isNishio: false,
+                      strategy: DetectPossibleUsedInLinesByOtherCagesDualLines()),
+        RegistryEntry(name: "GridEachCageWithPossibleMustIncludePossibleOnce", weight: 99, isNishio: false,
+                      strategy: GridEachCageWithPossibleMustIncludePossibleOnce()),
+        RegistryEntry(name: "DualLinesPossiblesSum", weight: 100, isNishio: false, strategy: LinesSingleCagePossiblesSumDual()),
+        RegistryEntry(name: "OddEvenCheckSumDual", weight: 110, isNishio: false, strategy: OddEvenCheckSumDual()),
     ]
 }
 

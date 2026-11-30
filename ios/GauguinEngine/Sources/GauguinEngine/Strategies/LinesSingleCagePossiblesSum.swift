@@ -31,3 +31,13 @@ struct LineSingleCagePossiblesSumSingle: HumanStrategy {
         linesSingleCagePossiblesSum(grid, cache, numberOfLines: 1)
     }
 }
+struct LinesSingleCagePossiblesSumDual: HumanStrategy {
+    func fillCells(_ grid: SolverGrid, _ cache: SolverCache) -> StrategyResult {
+        linesSingleCagePossiblesSum(grid, cache, numberOfLines: 2)
+    }
+}
+struct LinesSingleCagePossiblesSumTriple: HumanStrategy {
+    func fillCells(_ grid: SolverGrid, _ cache: SolverCache) -> StrategyResult {
+        linesSingleCagePossiblesSum(grid, cache, numberOfLines: 3)
+    }
+}
