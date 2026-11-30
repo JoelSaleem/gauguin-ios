@@ -30,5 +30,10 @@ data class GridLine(
 
     fun cages(): Set<GridCage> = cages
 
+    // Hash by (type, lineNumber) only — the default data-class hashCode includes `grid`, whose identity
+    // hash varies per Grid instance and makes HashSet<GridLine> iteration (hence the human solver)
+    // non-deterministic across solves. Value-based hashing makes the solver deterministic.
+    override fun hashCode(): Int = 31 * type.hashCode() + lineNumber
+
     override fun toString(): String = "GridLine type=$type, lineNumber=$lineNumber"
 }
